@@ -1,0 +1,35 @@
+---
+description: AI Agent rules for maintaining the portfolio project
+globs: **/*.*
+---
+
+# Project Skills & Guidelines
+
+## 1. Coding Standards
+- **Language**: TypeScript (v5.9.3+ features). Strict typing is mandatory. Avoid `any`.
+- **Framework**: Next.js 16 (App Router). Use Server Components by default. Use Client Components (`'use client'`) only when interactivity or hooks are required.
+- **Formatting**: Prettier is configured. All code must be formatted before committing.
+
+## 2. Directory Structure
+- `src/app/`: Next.js App Router pages and layouts.
+- `src/components/ui/`: Reusable, stateless UI components.
+- `src/components/layout/`: Layout components like Header, Footer.
+- `src/lib/`: Utility functions (e.g., markdown parser).
+- `data/`: External Markdown files containing content (`EXPERIENCE.md`, `SKILL_SHEET.md`).
+- `tests/`: Playwright E2E tests.
+- `documents/`: Project documentation and AI self-evaluation.
+
+## 3. Styling Rules
+- **Framework**: Tailwind CSS v4.
+- **No Magic Numbers**: Do not use arbitrary values like `p-[10px]` or text colors like `text-[#123456]`.
+- **Centralized Management**: All theme colors, fonts, and standard spacing are defined in `src/app/globals.css` using the `@theme` directive. Use CSS variables defined there.
+- **Sensational UI**: Use `framer-motion` for micro-interactions and smooth page transitions.
+
+## 4. Security & Data Management
+- Content is loaded from external Markdown files to separate logic from data.
+- User input in the contact form must be sanitized.
+- No real personal information should be committed to the public repository.
+
+## 5. Testing
+- Run Playwright tests before any major refactor: `npx playwright test`.
+- Ensure all major navigation paths and forms are covered.
