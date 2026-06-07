@@ -1,2 +1,2 @@
 # portfolio-eval-gemini
-geminiを使ったポートフォリオサイトのテンプレート
+gemini3.1 proを使ったポートフォリオサイトのテンプレート
